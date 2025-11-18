@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    font-variant-numeric: lining-nums tabular-nums;
+    /* outline: 1px solid red; */
+}
+
+:root {
+    --font-main: 'Fira Sans', sans-serif;
+    --color-white: #fff;
+    --color-black: #000;
+    --color-body: #11141D;
+    --colore-blue-dark: #203B7F;
+    --color-gray: #E9E9ED;
+    --color-blue-light: #3268CF;
+    --color-blue: #0B54E1;
+    --color-red-light: #B5000D;
+    --color-red-dark: #A00B16;
+  }
+  
+
+body {
+    background-color: var(--color-body);
+}
+
+a,
+li {
+    text-decoration: none;
+    list-style-type: none;
+}
+
+input:hover,
+a:hover,
+button:hover {
+    cursor: pointer;
+}
+
+
+.container {
+    max-width: 1568px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+h1, h2, h3, h4 {
+    font-weight: 700;
+    font-size: 54px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: var(--color-white);
+}
+h1 {
+    margin-bottom: 16px;
+}
+h2{
+    font-size: 48px;
+}
+h3 {
+    font-size: 44px;
+}
+h4{
+    font-size: 32px;
+    color: var(--color-black);
+    text-align: start;
+}
+h5 {
+    font-weight: 600;
+    font-size: 26px;
+    line-height: 90%;
+    letter-spacing: 0%;
+    color: var(--color-white);
+}
+
+a, p {
+    font-weight: 400;
+    font-size: 16px;
+}
+
+a {
+    
+    
+}
+
+/* === КНОПКИ === */
+button {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 180%;
+    letter-spacing: 0%;
+    border-radius: 100px;
+    color: var(--color-white);
+    padding: 10.5px 38.5px;
+}
+
+button:hover {
+    
+}
+
+button:active {
+    box-shadow: 3px 3px 3px #504f4f;
+    transform: scale(0.97);
+}
+
+
+.d-block {
+    display: none;
+}
+.no-scroll {
+    overflow: hidden;
+}
+
+
+
+
+/* @media (max-width: 600px) {
+    h1, h2{
+        font-size: 26px;
+    }
+    h3 {
+        font-size: 22px;
+    }
+    h3{
+        font-size: 18px;
+    }
+    h4{
+        font-size: 16px;
+    }
+    p {
+        font-size: 14px;
+    }
+} */

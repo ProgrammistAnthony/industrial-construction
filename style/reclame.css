@@ -1,0 +1,126 @@
+.reclame {
+    margin-top: -135px;
+}
+
+.reclame_content {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+.reclame_cards {
+    max-width: 340px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #fff;
+    border-radius: 3px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    overflow: hidden;
+    width: 100%;            
+    height: 512px;          
+    flex: 0 0 340px;
+    position: relative;
+}
+
+.card__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 30px 30px 20px 30px;
+    flex-grow: 1;
+}
+
+.card__content p {
+    width: 282px;
+    line-height: 100%;
+}
+
+.card__img img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.reclame_btn-right,
+.reclame_btn-left {
+    position: absolute;
+    top: 100%;
+    width: 44px;
+    height: 44px;
+    border-radius: 100%;
+    background-color: var(--color-white);
+    padding: 15px 16px;
+    border: none;
+    display: none;
+}
+.reclame_btn-left {
+    left: 0px;
+}
+.reclame_btn-right {
+    right: 0px;
+}
+.reclame_btn-left:hover,
+.reclame_btn-right:hover {
+    background-color: var(--color-blue);
+}
+.reclame_btn-right img,
+.reclame_btn-left img {
+    margin-bottom: 2px;
+}
+
+
+@media (max-width: 755px) {
+    .reclame_content {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    justify-content: flex-start;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    }
+    .reclame_btn-right,
+    .reclame_btn-left {
+        display: block;
+    }
+
+    .reclame_cards {
+        scroll-snap-align: start;
+    }
+}
+
+@media (max-width: 500px){
+    .reclame_btn-right,
+    .reclame_btn-left{
+        top: 113%;
+    }
+    .reclame_cards {
+    max-width: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;            
+    height: 512px;          
+    }
+    .card__content {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+        padding: 10px;
+        flex-grow: 1;
+    }
+    h4{
+        font-size: 22px;
+    }
+    .card__content p {
+    width: 250px;
+    line-height: 100%;
+}
+    .reclame {
+        margin-top: -60px;
+    }
+}

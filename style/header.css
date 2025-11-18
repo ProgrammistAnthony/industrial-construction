@@ -1,0 +1,204 @@
+.header_content {  
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 23px 0;
+}
+.header_logo {
+}
+.header_nav {
+}
+.header_nav ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+}
+.header_nav ul li {
+    color: var(--color-white);
+}
+.header_button {
+}
+.header_btn {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 8.5px 31.5px;
+    
+}
+.header_btn-2 {
+    display: none;
+}
+.header_btn:hover,
+.header_btn-2:hover {
+    background-color: var(--color-blue);
+    border-color: var(--color-blue);
+}
+
+.header_burger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 24px;
+    height: 18px;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.header_burger span {
+    height: 2px;
+    width: 100%;
+    background: var(--color-white);
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+
+.header_burger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(6px, 5px);
+}
+.header_burger.active span:nth-child(2) {
+    opacity: 0;
+}
+.header_burger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+}
+
+
+.header_nav-mobile {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.95);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.4s ease;
+    opacity: 0;
+    pointer-events: none;
+    color: var(--color-white);
+    z-index: 100;
+    }
+    .header_nav-mobile ul {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+    .header_nav-mobile ul li a{
+        font-size: 25px;
+    }
+    .header_nav-mobile ul li a,
+    .header_nav ul li a {
+        color: var(--color-white);
+    }
+
+    .header_nav-mobile.active {
+    display: flex;
+    opacity: 1;
+    pointer-events: auto;
+    }
+    .header_nav ul li a {
+        padding: 10.5px 18px; 
+        display: inline-block; 
+        transition: background-color 0.3s ease;
+        position: relative;
+    }
+    .header_nav ul li a:hover {
+        background-color: rgba(11, 84, 225, 0.3);
+    }
+    .header_nav ul li a:hover .header_nav-link-corner-1::after,
+    .header_nav ul li a:hover .header_nav-link-corner-1::before,
+    .header_nav ul li a:hover .header_nav-link-corner-2:after,
+    .header_nav ul li a:hover .header_nav-link-corner-2::before
+     {
+        display: block;
+    }
+
+/* Уголки на ссылках */
+.header_nav-link-corner {
+    
+}
+.header_nav-link-corner-1::after,
+.header_nav-link-corner-1::before,
+.header_nav-link-corner-2:after,
+.header_nav-link-corner-2::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    border: 1px solid rgba(11, 84, 225, 1);
+    position: absolute;
+    display: none;
+}
+.header_nav-link-corner-2::after{
+    top: 0px;
+    left: 0px;
+    border-bottom: none;
+    border-right: none;
+}
+.header_nav-link-corner-2::before{
+    top: 0px;
+    right: 0px;
+    border-bottom: none;
+    border-left: none;
+}
+.header_nav-link-corner-1::after{
+    bottom: 0px;
+    right: 0px;
+    border-top: none;
+    border-left: none;
+}
+.header_nav-link-corner-1::before {
+    bottom: 0px;
+    left: 0px;
+    border-top: none;
+    border-right: none;
+}
+.header_nav-link-corner-1 {
+    top: 0;
+}
+
+@media (max-width: 1140px) {
+    .header_nav ul {
+        gap: 5px;
+    }
+    .header_nav ul li a {
+        padding: 10px 12px;
+    }
+}
+@media (max-width: 976px) {
+        .header_nav {
+        display: none;
+    }
+
+    .header_burger {
+        display: flex;
+    }
+
+    .header_content {
+        justify-content: center;
+        gap: 60px;
+    }
+    .header_btn {
+        display: none;
+    }
+    .header_btn-2 {
+        display: block;
+    }
+}
+
+@media (max-width: 555px) {
+    .header_content {
+        flex-direction: column;
+        gap: 20px;
+        position: relative;
+    }
+    .header_burger {
+        position: absolute;
+        top: 35px;
+        right: 0;
+    }
+}

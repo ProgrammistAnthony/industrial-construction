@@ -1,0 +1,102 @@
+.contacts {
+    background-color: var(--color-white);
+    padding: 101px 0px;
+    width: 100%;
+}
+.contacts_content {
+    display: flex;
+    justify-content: flex-start;
+    background-color: var(--colore-blue-dark);
+    border-radius: 3px;
+    justify-content: space-between;
+    padding: 9px;
+}
+.container_contacts {
+    padding: 0 63px;
+}
+.container_contacts h2 {
+    text-align: start;
+    margin-bottom: 10px;
+    color: var(--color-black);
+}
+.container_contacts > p {
+    margin-bottom: 60px;
+    font-weight: 400;
+    font-size: 20px;
+}
+.contacts_content-left {
+    padding: 70px 20px 70px 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.contacts_left {
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+}
+.contacts_item {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+.contacts_item img {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+}
+.contacts_left-text {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: var(--color-white);
+}
+.contacts_left-text a {
+    color: var(--color-white);
+}
+.contacts_left-text a:hover {
+    text-decoration: underline;
+}
+.contacts_right {
+    width: 100%;
+    max-width: 700px;
+}
+
+@media (max-width: 1320px) {
+    .contacts_content {
+        flex-direction: column-reverse;
+    }
+    .contacts_right {
+    width: 100%;
+    max-width: 1320px;
+}
+@media (max-width: 992px) {
+    .container_contacts {
+        padding: 0 63px;
+    }
+}
+
+}
+@media (max-width: 620px) {
+    .contacts_content-left {
+        padding: 70px 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+}
+    .contacts_left-text h5 {
+        font-size: 16px;
+    }
+    .contacts_left-text p {
+        font-size: 10px;
+    }
+
+}
+@media (max-width: 360px) {
+    .contacts_content-left p {
+    font-size: 14px;
+}
+    .contacts_content-left h5 {
+        font-size: 18px;
+    }
+}
